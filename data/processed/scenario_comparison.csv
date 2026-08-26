@@ -1,0 +1,4 @@
+scenario,total_cost_usd,mass_kg,time_hr,chassis_material,body_material,labor_rate_usd_per_hr,classification
+A — Low-Cost,4086,46.0,163.9,AISI 1018 only,GFRP,18,CALC
+B — Balanced,4873,43.9,178.9,AISI 1018 + 4130,GFRP,20,CALC
+C — Lightweight,5419,38.5,188.9,AISI 4130 all,CFRP,20,CALC

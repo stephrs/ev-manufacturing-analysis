@@ -1,0 +1,29 @@
+stage_id,stage_name,stream,process_hr,setup_hr,insp_hr,classification,total_active_hr,va_hr
+1,Material Procurement,Chassis,0.5,0.0,0.0,NVAN,0.5,0.0
+2,Incoming Inspection,Chassis,0.5,0.1,0.5,NVAN,1.1,0.0
+3,Layout & Marking,Chassis,1.0,0.2,0.2,NVAN,1.4,0.0
+4,Tube Cutting,Chassis,3.5,0.5,0.5,VA,4.5,3.5
+5,Tube Bending,Chassis,3.0,1.0,0.5,VA,4.5,3.0
+6,Tube Notching,Chassis,5.5,0.5,1.0,VA,7.0,5.5
+7,Jig Fabrication,Chassis,6.0,1.0,0.5,NVAN,7.5,0.0
+8,Tack Welding,Chassis,4.0,0.5,0.5,VA,5.0,4.0
+9,Pre-Weld Check,Chassis,0.0,0.2,1.5,NVAN,1.7,0.0
+10,Full TIG Welding,Chassis,9.0,0.5,0.5,VA,10.0,9.0
+11,Post-Weld Dim. Check,Chassis,0.0,0.3,1.5,NVAN,1.8,0.0
+12,Weld Visual Insp.,Chassis,0.0,0.2,1.5,NVAN,1.7,0.0
+13,Weld Grinding,Chassis,2.0,0.2,0.5,NVAN,2.7,0.0
+14,Bracket Drilling,Chassis,2.5,0.5,0.5,VA,3.5,2.5
+15,Bracket Welding,Chassis,3.0,0.5,0.5,VA,4.0,3.0
+16,Surface Prep,Chassis,2.5,0.3,0.3,NVAN,3.0999999999999996,0.0
+17,Primer & Paint,Chassis,3.5,0.5,0.5,VA,4.5,3.5
+18,Final Chassis Insp.,Chassis,0.0,0.5,2.0,NVAN,2.5,0.0
+19,Panel Design Final,Body,6.0,0.5,0.5,NVAN,7.0,0.0
+20,Foam Plug Fab,Body,16.0,1.0,1.0,NVAN,18.0,0.0
+21,Plug Surface Finishing,Body,20.0,0.5,1.0,NVAN,21.5,0.0
+22,Mold Manufacturing,Body,18.0,1.5,1.0,NVAN,20.5,0.0
+23,Mold Finishing,Body,6.0,0.3,0.5,NVAN,6.8,0.0
+24,Panel Layup,Body,12.0,0.5,1.0,VA,13.5,12.0
+25,Curing,Body,0.0,0.1,0.5,VA,0.6,0.0
+26,Demolding,Body,3.0,0.0,0.5,VA,3.5,3.0
+27,Trimming & Drilling,Body,7.0,0.5,1.0,VA,8.5,7.0
+28,Surface Finishing & Paint,Body,12.0,1.0,0.5,VA,13.5,12.0

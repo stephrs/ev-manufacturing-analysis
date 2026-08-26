@@ -1,0 +1,12 @@
+code,defect_type,stream,frequency,severity,detection_stage,classification,cumulative_pct
+D-01,Poor tube notch fit,Chassis,18,Medium,Stage 6 / Stage 9,SYN,22.5
+D-02,Composite air entrapment,Body,15,Medium,Stage 24 / Stage 26,SYN,41.2
+D-03,Weld porosity,Chassis,12,High,Stage 12,SYN,56.2
+D-04,Tube cut length error,Chassis,10,Medium,Stage 4 / Stage 9,SYN,68.8
+D-05,Composite dry spot,Body,8,High,Stage 24,SYN,78.8
+D-06,Post-weld distortion,Chassis,5,High,Stage 11,SYN,85.0
+D-07,Tube bend angle error,Chassis,4,Medium,Stage 5,SYN,90.0
+D-08,Weld undercut,Chassis,3,High,Stage 12,SYN,93.8
+D-09,GFRP edge delamination,Body,3,Medium,Stage 27,SYN,97.5
+D-10,Paint adhesion failure,Both,1,Low,Stage 17/28,SYN,98.8
+D-11,Bracket misalignment,Chassis,1,High,Stage 15,SYN,100.0

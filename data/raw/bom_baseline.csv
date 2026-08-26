@@ -1,0 +1,28 @@
+id,name,category,material,spec,qty,length_mm,unit_mass_kg_per_m,total_mass_kg,price_per_kg_usd,material_cost_usd,process
+C-01,Main longit. rail,Chassis,AISI 1018,25.4×2.0mm tube,2,1800,1.154,4.155,2.0,8.31,TIG welding
+C-02,Front bulkhead perim.,Chassis,AISI 1018,25.4×2.0mm tube,1,2000,1.154,2.308,2.0,4.62,TIG welding
+C-03,Front bulkhead diags,Chassis,AISI 1018,25.4×1.6mm tube,4,365,0.939,1.369,2.0,2.74,TIG welding
+C-04,Front hoop main tube,Chassis,AISI 1018,25.4×2.0mm tube,1,1800,1.154,2.077,2.0,4.15,TIG + bending
+C-05,Front hoop bracing,Chassis,AISI 1018,25.4×1.6mm tube,2,650,0.939,1.221,2.0,2.44,TIG welding
+C-06,Main roll hoop,Chassis,AISI 4130,25.4×2.4mm tube,1,2200,1.347,2.964,5.0,14.82,TIG + bending
+C-07,Hoop rear bracing,Chassis,AISI 4130,25.4×2.4mm tube,2,800,1.347,2.155,5.0,10.78,TIG welding
+C-08,Side impact upper,Chassis,AISI 1018,25.4×2.0mm tube,2,895,1.154,2.065,2.0,4.13,TIG welding
+C-09,Side impact lower,Chassis,AISI 1018,25.4×2.0mm tube,2,895,1.154,2.065,2.0,4.13,TIG welding
+C-10,Side impact diags,Chassis,AISI 1018,25.4×1.6mm tube,4,550,0.939,2.066,2.0,4.13,TIG welding
+C-11,Floor pan frame,Chassis,AISI 1018,25.4×2.0mm tube,1,1790,1.154,2.065,2.0,4.13,TIG welding
+C-12,Floor cross members,Chassis,AISI 1018,25.4×1.6mm tube,3,500,0.939,1.409,2.0,2.82,TIG welding
+C-13,Battery tray longit.,Chassis,AISI 1018,25.4×1.6mm tube,2,750,0.939,1.408,2.0,2.82,TIG welding
+C-14,Battery tray X-members,Chassis,AISI 1018,25.4×1.6mm tube,3,450,0.939,1.268,2.0,2.54,TIG welding
+C-15,Battery firewall,Chassis,AISI 1018,3mm sheet,1,0,0.0,2.825,1.8,5.09,Cut + weld
+C-16,Rear frame longit.,Chassis,AISI 1018,25.4×1.6mm tube,2,860,0.939,1.616,2.0,3.23,TIG welding
+C-17,Rear X-members,Chassis,AISI 1018,25.4×1.6mm tube,2,450,0.939,0.846,2.0,1.69,TIG welding
+C-18,Motor mount brackets,Chassis,AISI 1018,4mm plate,2,0,0.0,0.942,1.8,1.7,Cut + drill
+C-19,Susp. mounts front,Chassis,AISI 1018,4mm plate,8,0,0.0,1.206,1.8,2.17,Cut + drill
+C-20,Susp. mounts rear,Chassis,AISI 1018,4mm plate,8,0,0.0,1.206,1.8,2.17,Cut + drill
+B-01,Nose cone,Body,GFRP,E-glass/epoxy 2-ply,1,0,0.0,1.5,8.0,20.8,Hand layup
+B-02,Side pod — left,Body,GFRP,E-glass/epoxy 2-ply,1,0,0.0,2.0,8.0,27.74,Hand layup
+B-03,Side pod — right,Body,GFRP,E-glass/epoxy 2-ply,1,0,0.0,2.0,8.0,27.74,Hand layup
+B-04,Undertray,Body,GFRP,E-glass/epoxy 2-ply,1,0,0.0,2.25,8.0,31.21,Hand layup
+B-05,Cockpit surround,Body,GFRP,E-glass/epoxy 2-ply,1,0,0.0,1.0,8.0,13.87,Hand layup
+B-06,Rear engine cover,Body,GFRP,E-glass/epoxy 2-ply,1,0,0.0,1.25,8.0,17.34,Hand layup
+B-07,Dashboard panel,Body,6061-T6,3mm sheet,1,0,0.0,0.61,5.0,6.08,Cut + drill
